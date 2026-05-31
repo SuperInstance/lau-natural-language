@@ -1,0 +1,13 @@
+[package]
+name = "lau-natural-language"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "NLP fundamentals — text processing, tokenization, and language models for agent language understanding"
+repository = "https://github.com/SuperInstance/lau-natural-language"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+nalgebra = "0.33"
+
+[dev-dependencies]
